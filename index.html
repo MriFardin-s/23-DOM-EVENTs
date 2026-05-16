@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVENTS</title>
+</head>
+<body>
+    <h1>DOM</h1>
+    <!-- option 1 for event handler -->
+    <button onclick="console.log(7);
+    ">Click me</button>
+    <button onclick="console.log(63)">Another button</button>
+    <br>
+    <!-- option 2 for click event handler -->
+     <button onclick="makeYellow()">Make yellow</button>
+     <br>
+     <!-- option 3 get element by id and then set onclick to a function -->
+     <button id="btn-blue">Make Blue</button>
+     <button id="btn-purple">Make Purple</button>
+    <br>
+     <!-- option 4 : addEventListener  -->
+      <button id="btn-green"> Make green</button>
+     <script>
+    //    document.getElementById().addEventListener('event type', handler)
+    document.getElementById('btn-green').addEventListener('click', function makeGreen(){
+        // console.log(777)
+        document.body.style.backgroundColor = 'green'
+    })
+     </script>
+    <script src="js/event.js"></script>
+</body>
+</html>
